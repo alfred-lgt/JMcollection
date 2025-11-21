@@ -1,0 +1,35 @@
+<!-- <i class='bx bx-menu'></i> menu 
+ <i class='bx bx-search'></i> search
+ <i class='bx bx-user'></i>-->
+<nav>
+  <div class="navbar">
+    <div class="welcom">welcom to JMC</div>
+    <div class="titlesmall">
+      <h2 class="h2">
+        <strong>JMC</strong>
+      </h2>
+      <div class="logo"><img src="./img/img1.png" alt="" /></div>
+    </div>
+
+    <div class="title">
+      <h1 class="h1">
+        <strong>JMCOLLECTION</strong>
+      </h1>
+      <div class="logo"><img src="./img/img1.png" alt="" /></div>
+    </div>
+
+    <div class="boxicon">
+      <div class="search-icon"><i class="bx bx-search"></i></div>
+      <div class="menu"><i class="bx bx-menu"></i></div>
+      <div class="user"><i class="bx bx-user"></i></div>
+    </div>
+  </div>
+</nav>
+<!--<video
+              src="./img/videoo1.mp4"
+              autoplay
+              muted
+              loop
+              class="prechoes"
+            ></video
+          >-->
